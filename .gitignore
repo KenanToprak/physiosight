@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data & Recordings (KVKK / Zero-Video Retention — asla video commit etme)
+*.mp4
+*.avi
+*.mov
+*.mkv
+datasets/
+*.csv
+*.json
+!package.json
+!tsconfig.json
+
+# Logs & Environment
+.env
+*.log
